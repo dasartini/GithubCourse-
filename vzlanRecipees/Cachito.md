@@ -22,7 +22,7 @@
 8. Bake at 180°C for 15–20 minutes or until golden brown.
 
 ## Serving
-Best served warm for breakfast or as a snack. And maybe some coffee
+Best served warm for breakfast or as a snack. And maybe some coffee with oat milk 
 
 ## Notes
 You can add cheese or bacon for extra flavor.
